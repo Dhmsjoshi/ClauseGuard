@@ -1,10 +1,10 @@
 # ClauseGuard — Progress Tracker
 
 ## Level 1 (Laptop Only — MySQL, Zero AI, Zero Deployment)
-- [ ] Spring Boot project initialized (`mysql-connector-j`) & `git init` done
-- [ ] Local MySQL database `clauseguard_db` created & `application.properties` configured with env vars
-- [ ] `BaseAuditableEntity` (`@MappedSuperclass` with `id`, `createdAt`, `updatedAt` as `Instant`)
-- [ ] `DocumentEntity` (extends `BaseAuditableEntity`) + `DocumentRepository` created
+- [x] Spring Boot project initialized (`mysql-connector-j`, Flyway) & `git init` done
+- [x] Local MySQL database `clauseguard_db` created & `application.properties` configured with env vars & Flyway (`spring.jpa.hibernate.ddl-auto=validate`, `src/main/resources/db/migration/V1__create_documents_table.sql`)
+- [x] `BaseAuditableEntity` (`@MappedSuperclass` with `id`, `createdAt`, `updatedAt` as `Instant`)
+- [x] `DocumentEntity` (extends `BaseAuditableEntity`) + `DocumentRepository` created
 - [ ] Custom unchecked exceptions + `GlobalExceptionHandler`
 - [ ] `PdfTextExtractor` service + unit test
 - [ ] `DocumentResponse` DTO record + `DocumentService`

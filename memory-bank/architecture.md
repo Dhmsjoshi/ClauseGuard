@@ -3,6 +3,7 @@
 ## Tech Stack
 - Java 21 LTS, Maven, Spring Boot 4.2.1
 - DB: **MySQL** (`com.mysql:mysql-connector-j`, version managed by Spring Boot)
+- Migrations: **Flyway** (`flyway-core`, `flyway-mysql`) with `spring.jpa.hibernate.ddl-auto=validate`
 - PDF Extraction: Apache PDFBox 3.0.8
 - AI Integration (Level 2): Spring Boot `RestClient` + Gemini API behind `ContractAnalysisClient` interface
 - Testing: JUnit 5, Spring Boot Test, Mockito
@@ -22,8 +23,9 @@
     - `AiAnalysisException` (502)
 
 ## Database & Auditing Conventions
-- Keep MySQL credentials strictly in environment variables (`${DB_URL}`, `${DB_USERNAME}`, `${DB_PASSWORD}`) with local defaults in `application.yml` (never commit real passwords).
+- Keep MySQL credentials strictly in environment variables (`${DB_URL}`, `${DB_USERNAME}`, `${DB_PASSWORD}`) with local defaults in `application.properties` (never commit real passwords).
 - Local DB name: `clauseguard_db`.
+- **Migrations (`src/main/resources/db/migration/V1__create_documents_table.sql`):** Schema managed via Flyway.
 - **Base Entity (`@MappedSuperclass`):** All entities extend `BaseAuditableEntity` containing:
     - `id` (`BIGINT`, PK, `AUTO_INCREMENT`, `GenerationType.IDENTITY`)
     - `createdAt` (`java.time.Instant` -> MySQL `DATETIME(6)`, `NOT NULL`, `updatable = false`)

@@ -1,15 +1,15 @@
 # Active Context
 
 ## Current Focus
-Starting **Level 1, Step 1**: Project setup with MySQL (`com.mysql:mysql-connector-j`) and creating `BaseAuditableEntity`, `DocumentEntity`, and `DocumentRepository`.
+Continuing **Level 1**: Implementing custom unchecked exceptions (`DocumentNotFoundException`, `InvalidDocumentException`, `PdfExtractionException`, `AiAnalysisException`) and `GlobalExceptionHandler` (`@RestControllerAdvice`).
 
-## Immediate Next 2 Steps
-1. Create `clauseguard_db` in local MySQL, configure `application.properties`, and verify `mvn spring-boot:run` starts cleanly.
-2. Create `BaseAuditableEntity` (`@MappedSuperclass`, `Instant` timestamps), `DocumentEntity` (using MySQL `LONGTEXT` for `raw_text`), and `DocumentRepository` in Plan Mode first.
+## Immediate Next Steps
+1. Create custom exception classes extending `RuntimeException`.
+2. Implement `GlobalExceptionHandler` to handle them centrally and return standardized JSON error responses.
+3. Verify compilation and test suite.
 
 ## Notes / Rules for Cline
-- Always start in **Plan Mode** and explain which files you will create/edit.
-- Use `com.mysql:mysql-connector-j` (let Spring Boot manage the version).
+- Always start in **Plan Mode** when introducing new modules or features.
+- Use `com.mysql:mysql-connector-j` and Flyway migrations.
 - All JPA entities must extend `BaseAuditableEntity` and use `java.time.Instant` for timestamps.
-- Do not modify already-tested files unless explicitly asked.
 - Never hardcode database passwords or API keys.
