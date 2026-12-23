@@ -5,7 +5,7 @@
 - [x] Local MySQL database `clauseguard_db` created & `application.properties` configured with env vars & Flyway (`spring.jpa.hibernate.ddl-auto=validate`, `src/main/resources/db/migration/V1__create_documents_table.sql`)
 - [x] `BaseAuditableEntity` (`@MappedSuperclass` with `id`, `createdAt`, `updatedAt` as `Instant`)
 - [x] `DocumentEntity` (extends `BaseAuditableEntity`) + `DocumentRepository` created
-- [ ] Custom unchecked exceptions + `GlobalExceptionHandler`
+- [x] Custom unchecked exceptions + `GlobalExceptionHandler`
 - [ ] `PdfTextExtractor` service + unit test
 - [ ] `DocumentResponse` DTO record + `DocumentService`
 - [ ] `DocumentController` (`POST /api/documents/upload`, `GET /api/documents`, `GET /api/documents/{id}`)

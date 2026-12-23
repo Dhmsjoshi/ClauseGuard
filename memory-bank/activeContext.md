@@ -1,11 +1,11 @@
 # Active Context
 
 ## Current Focus
-Continuing **Level 1**: Implementing custom unchecked exceptions (`DocumentNotFoundException`, `InvalidDocumentException`, `PdfExtractionException`, `AiAnalysisException`) and `GlobalExceptionHandler` (`@RestControllerAdvice`).
+Continuing **Level 1**: Implementing `PdfTextExtractor` service + unit test.
 
 ## Immediate Next Steps
-1. Create custom exception classes extending `RuntimeException`.
-2. Implement `GlobalExceptionHandler` to handle them centrally and return standardized JSON error responses.
+1. Implement `PdfTextExtractor` service using Apache PDFBox.
+2. Write unit tests for `PdfTextExtractor`.
 3. Verify compilation and test suite.
 
 ## Notes / Rules for Cline
