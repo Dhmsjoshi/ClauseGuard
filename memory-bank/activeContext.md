@@ -1,12 +1,11 @@
 # Active Context
 
 ## Current Focus
-Continuing **Level 1**: Implementing `PdfTextExtractor` service + unit test.
+Completed **Level 1**: Custom unchecked exceptions and `GlobalExceptionHandler`. Moving on to **`PdfTextExtractor` service + unit test**.
 
 ## Immediate Next Steps
-1. Implement `PdfTextExtractor` service using Apache PDFBox.
-2. Write unit tests for `PdfTextExtractor`.
-3. Verify compilation and test suite.
+1. Create `PdfTextExtractor` service utilizing Apache PDFBox to parse text from uploaded PDF files safely.
+2. Write unit tests for `PdfTextExtractor` using mock PDF files or streams.
 
 ## Notes / Rules for Cline
 - Always start in **Plan Mode** when introducing new modules or features.
