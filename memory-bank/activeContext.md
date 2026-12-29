@@ -1,11 +1,12 @@
 # Active Context
 
 ## Current Focus
-Completed **Level 1**: Custom unchecked exceptions and `GlobalExceptionHandler`. Moving on to **`PdfTextExtractor` service + unit test**.
+Completed **`PdfTextExtractor` service + unit test**. Moving on to **`DocumentResponse` DTO record + `DocumentService`**.
 
 ## Immediate Next Steps
-1. Create `PdfTextExtractor` service utilizing Apache PDFBox to parse text from uploaded PDF files safely.
-2. Write unit tests for `PdfTextExtractor` using mock PDF files or streams.
+1. Create `DocumentResponse` DTO record.
+2. Implement `DocumentService` interface and `DocumentServiceImpl` in the `service.document` sub-package following SOLID principles and handling document upload, listing, and retrieval.
+3. Write unit tests for `DocumentService`.
 
 ## Notes / Rules for Cline
 - Always start in **Plan Mode** when introducing new modules or features.

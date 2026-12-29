@@ -1,7 +1,7 @@
 # ClauseGuard — Architecture & Engineering Standards
 
 ## Tech Stack
-- Java 21 LTS, Maven, Spring Boot 4.2.1
+- Java 17 LTS, Maven, Spring Boot 4.2.1
 - DB: **MySQL** (`com.mysql:mysql-connector-j`, version managed by Spring Boot)
 - Migrations: **Flyway** (`flyway-core`, `flyway-mysql`) with `spring.jpa.hibernate.ddl-auto=validate`
 - PDF Extraction: Apache PDFBox 3.0.8
