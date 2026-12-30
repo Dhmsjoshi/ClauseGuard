@@ -1,12 +1,14 @@
 # Active Context
 
 ## Current Focus
-Completed **`PdfTextExtractor` service + unit test**. Moving on to **`DocumentResponse` DTO record + `DocumentService`**.
+Completed and tested `DocumentResponse` DTO record and `DocumentService` (with Mockito unit tests). Moving on to `DocumentController`.
 
 ## Immediate Next Steps
-1. Create `DocumentResponse` DTO record.
-2. Implement `DocumentService` interface and `DocumentServiceImpl` in the `service.document` sub-package following SOLID principles and handling document upload, listing, and retrieval.
-3. Write unit tests for `DocumentService`.
+1. Create `DocumentController` with endpoints:
+   - `POST /api/documents/upload` (Multipart upload)
+   - `GET /api/documents` (List all documents)
+   - `GET /api/documents/{id}` (Get document details)
+2. Write unit/integration tests for `DocumentController`.
 
 ## Notes / Rules for Cline
 - Always start in **Plan Mode** when introducing new modules or features.

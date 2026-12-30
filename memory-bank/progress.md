@@ -6,8 +6,8 @@
 - [x] `BaseAuditableEntity` (`@MappedSuperclass` with `id`, `createdAt`, `updatedAt` as `Instant`)
 - [x] `DocumentEntity` (extends `BaseAuditableEntity`) + `DocumentRepository` created
 - [x] Custom unchecked exceptions + `GlobalExceptionHandler`
-- [x] `PdfTextExtractor` service + unit test
-- [ ] `DocumentResponse` DTO record + `DocumentService`
+- [x] `PdfTextExtractor` service + unit test (Tested & Committed)
+- [x] `DocumentResponse` DTO record + `DocumentService` (Tested & Committed)
 - [ ] `DocumentController` (`POST /api/documents/upload`, `GET /api/documents`, `GET /api/documents/{id}`)
 - [ ] Tested with Postman & `mvn test` passes
 
